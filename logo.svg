@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d58a"/><stop offset="1" stop-color="#b7802d"/></linearGradient></defs>
+<path d="M150 12 270 80v140l-120 68L30 220V80z" fill="#0d0c09" stroke="url(#g)" stroke-width="8"/>
+<path d="M150 35 248 91v118l-98 56-98-56V91z" fill="none" stroke="#d9ad53" stroke-width="2" opacity=".65"/>
+<path d="M78 104h144l-19 24H97zm0 39h116l-19 24H97zm0 39h88l-19 24H97z" fill="url(#g)"/>
+<path d="m199 104 31 0-42 100h-31z" fill="#f4d58a"/>
+<text x="150" y="250" text-anchor="middle" fill="#f4d58a" font-family="Arial,sans-serif" font-weight="900" font-size="18" letter-spacing="4">DC</text>
+</svg>
